@@ -1,0 +1,19 @@
+shop api 沟通结果
+
+| 选型名称       |     选型结果   |  
+| ------------- |:-------------:| 
+| php版本     | 7.0.11           |
+| 数据库连接方式     | pdo        |
+| php 开发框架 | lumen/laravel   |
+| php编码规范  | psr2/1          |
+| php编码格式化和检查 | phpcs phpcbf phpmd|
+| php组件依赖管理   | composer|
+| php单元测试框架(推荐)|phpunit|
+| php 日志框架| monolog|    
+| 日志搜集 | elk (或者graylog)| 
+| 接口风格 | restapi|
+| 授权方式 |   采用类似微信推送消息机制(暂定)   |
+| 频率控制 |  通过依赖公共组件  |
+| 服务调用 | 提供封装好sdk和接口文档 |
+| 接口文档 | 波奇文档管理（或者swagger、markdown） |
+| 接口协议格式| 支持json和xml,协议内容待定|
