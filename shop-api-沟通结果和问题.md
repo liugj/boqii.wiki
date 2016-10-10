@@ -44,7 +44,7 @@
 | 选型名称             | 方案   |     选型结果  |   
 | -------------------- |:------:|:-------------:|   
 | php编码规范          || psr2          |   
-| php编码格式化和检查  || phpcs phpcbf phpmd|
+| php编码格式化和检查  || PHP_CodeSniffer(phpcs phpcbf) phpmd|
 | php组件依赖管理      || composer|
 | php单元测试框架(推荐)|| phpunit|  
 | 授权方式             || 采用类似微信推送消息机制(暂定)   |   
