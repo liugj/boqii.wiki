@@ -144,3 +144,4 @@
 * [Swagger](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io)
 * [Controllers](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io/controllers)
 * [Models](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io/models)
+* [在线联调demo](http://petstore.swagger.io/)
