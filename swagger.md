@@ -141,7 +141,7 @@
 
 ### PHP 实例
 
-* [Swagger](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io)
-* [Controllers](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io/controllers)
-* [Models](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io/models)
+* [Swagger](http://code.boqii.com/doc/shopapi/tree/master)
+* [Controllers](http://code.boqii.com/doc/shopapi/tree/master/controllers)
+* [Models](http://code.boqii.com/doc/shopapi/tree/master/models)
 * [在线联调demo](http://petstore.swagger.io/)
