@@ -140,3 +140,7 @@
 * 前后端分离
 
 ### PHP 实例
+
+* [Swagger](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io)
+* [Controllers](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io/controllers)
+* [Models](https://github.com/zircote/swagger-php/tree/master/Examples/petstore.swagger.io/models)
