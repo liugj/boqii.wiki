@@ -13,10 +13,11 @@
 
 6.执行 ssh-keygen
 
-7. 执行 vagrant box add laravel/homestead
+7.执行 vagrant box add laravel/homestead
 
 8.添加 ssh keys 到 
- 
+
+ ![](https://github.com/liugj/boqii/blob/master/%E7%AC%AC8%E6%AD%A5.png)
 
 9.在工作硬盘新建ec文件夹，然后执行下面
 git clone git@code.boqii.com:ec/shop.git
