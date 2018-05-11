@@ -57,7 +57,7 @@ $ vagrant ssh [vm-name]
 12.将文件 Homestead.yaml 覆盖到 
 /e/work/homestead 中，修改 
 
- 
+ ![](https://github.com/liugj/boqii/blob/master/%E7%AC%AC12%E6%AD%A5.png)
 
 
 13.修改本机 host文件，添加如下:
@@ -71,12 +71,16 @@ git@code.boqii.com:community/static.git community/static
 15.修改静态文件路径
 /e/code/ec/shop
 vi application/config/localhost/constants.php
- 
+ ![](https://github.com/liugj/boqii/blob/master/%E7%AC%AC15%E6%AD%A5.png)
 
 16.刷新 http://shoplocal.boqii.com/  (Ci框架)
- 
+  ![](https://github.com/liugj/boqii/blob/master/%E7%AC%AC16%E6%AD%A5.png)
 表示成功
 
 17.查看商城接口是否正常(lumen框架5.4)
 http://openapi-shop-local.boqii.com/
  
+  ![](https://github.com/liugj/boqii/blob/master/%E7%AC%AC17%E6%AD%A5.png)
+
+以上需要的相关软件，见百度云盘(永久有效)
+链接：https://pan.baidu.com/s/1CshwjH-FaQOfV8Z258jniA 密码：xu44
